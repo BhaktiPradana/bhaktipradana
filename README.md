@@ -1,86 +1,95 @@
-# Hi there, I'm Bhakti - aka [Bhakti Pradana] 👋
-## About me:
-- 🔭 I’m currently working at [Continental Automotive Hungary Kft.](https://www.continental.com/hu-hu/)
-- 🌱 I’m currently learning PLC Program, C++ and Python
-- 📑 Certified Lean Six Sigma Green Belt
-- 👯 I’m looking to collaborate as Automation System
-- 🤔 I’m looking for suggest for Automation and Data Scientist
-- 💬 Ask me about anything
-- 📫 How to reach me: bhaktipradana24@gmail.com
+<div align="center">
 
-## Education:
-#### 1. [BINUS UNIVERSITY](https://binus.ac.id/) | Master Engineering - Industrial Engineering | Jakarta `2023-2025`
-   - Organization AIESEC, Digistar Club by Telkom Indonesia
-   - Publication : https://doi.org/10.14716/ijtech.v16i6.7557
+# Bhakti Pradana
 
-#### 2. [State Polytechnic of Malang](https://polinema.ac.id) | Bachelor of Electrical Engineering | Malang `2016-2020`
-   - Chairman of Student Representative Council 
-   - Member of Division Software Robotics Community 
-  
- #### 2. [Vocational High School of Mambaul Ulum](https://dapo.kemdikbud.go.id/sekolah/B92CD0E0153EBFFB359A) | Automation Industry Engineering | Probolinggo `2013-2016`
-   - Chief of Student Council
+### Manufacturing & Test Automation Engineer × Full-Stack Developer
 
-## Work Experience:
-#### 1. [Continental Automotive Hungary Kft.](https://www.continental.com/hu-hu/) | Test Automation[ | Budapest `April'2023 - Present`
-      - Utilize Industrial Automation and Digital Twin technologies for simulation and validation of testing methods prior to implementation.
-      - Develop test scripts using Oracle Database and Programming(C++,Python).
-      - Ensure seamless integration with MES Control and Setting to support automation testing.
-      - Leverage Lean Six Sigma methodologies to identify and eliminate inefficiencies.
-      - Optimize and Roll Out Test Scripts Continuously
-      - Execute script validation using AOI Camera Inspection and Control.
-      - Maintain accurate and transparent documentation through Production Lean Check techniques.
-      - Utilize Additive Manufacturing and Digital Twin technologies to support innovative validation processes.
-      - Provide data insights using Microsoft Power BI to monitor testing performance.
-      - Coordinate test method development using Value Stream Mapping to identify improvement opportunities.
-      - Integrate testing tools with global systems through MES Control and Setting.
-      - Adjust and configure robotics using Robot Setting and Adjustment to ensure smooth testing operation
-      CONFERENCES :
-      I'm honored to have the opportunity to share innovative ideas at the AI CONVENTION 2024, a conference focused on the advancements in AI. During the "AI for Decision Makers" session, we are bringing together professionals from various fields to exchange insights on how AI can drive informed decision-making, enhance strategic planning and forecasting, and provide valuable insights into AI governance and risk management for organizations.
-    
-#### 2. [Panasonic Industrial Devices](https://panasonic.jp/) | Maintenance Supervisor - Coil Automotive | Batam `April'2022 - 2023`
-     - Leading, driving and developing skills Maintenance team. 
-     - Prepare weekly maintenance schedules and allocate work. 
-     - Handles discipline and termination of employees as needed and in accordance with company policy 
-     - Responsible and conduct continuous improvements, quality awareness, productivity, line balancing, efficiency, innovation/development, cost saving, stabilization
-       machine performance.
-     - Design maintenance strategies, procedures, and methods
-     - Control maintenance tools, stores, and equipment
-     - Perform to check and verify evidence machine data checksheet, measure machine capabilities (CPK), ensure the machine operates according to specifications,
-       correlation data of machine Auto Electrical Inspection, take data, and prepare product sample.
-     - Ensuring that machinery, systems, infrastructure, and equipment run optimally with minimal downtime
-#### 3. [Dynacast International](https://www.dynacast.com/en) | Process Improvement Engineer | Batam `April'2021-2022`
-     - Conducting research to develop new and improved processes for manufacturing
-     - Meeting with production managers to assess existing processes.
-     - Take leadership of projects in development, managing all team members assigned to projects to keep them moving forward on schedule.
-     - Leads and deploys best practices in the manufacturing process by supporting continuous improvement in various manufacturing processes by reducing the tooling
-       costs and improving the flow of material and setting up cycle times.
-     - Understanding process flow, line balance, automation, and troubleshooting
-     - Evaluating processes and equipment to ensure compliance with environmental and safety regulation
-     - Provide processes documentation and operating instructions/work instructions
-   
-##### Project :
-      - Make a weighing machine automatically to separate parts according to their weight.
-      - Make the concept of calculating the lifetime of the cutter on a fine trimming machine.
-      - Make the concept of the degate process which was originally manual into an ultrasonic process and resulting in a more efficient process of lifetime saving
+*Bridging shop-floor manufacturing excellence with enterprise full-stack software, Industry 4.0 digitalization, and applied AI.*
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://project-portofolio-beta.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bhakti%20Pradana-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhaktipradana/)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhaktipradana24@gmail.com)
+[![Publication](https://img.shields.io/badge/IJTech-Publication-1F6FEB?style=for-the-badge&logo=googlescholar&logoColor=white)](https://doi.org/10.14716/ijtech.v16i6.7557)
+
+</div>
 
 ---
 
-### Languages and Tools:
+## About Me
 
-<img align="left" alt="MySQL" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" style="padding-right:10px;" />
-<img align="left" alt="Python" width="30px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/110px-Python-logo-notext.svg.png?20100317150552" style="padding-right:10px;" />
-<img align="left" alt="C++" width="30px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/ISO_C%2B%2B_Logo.svg/120px-ISO_C%2B%2B_Logo.svg.png" style="padding-right:10px;" />
-<img align="left" alt="Excel" width="30px" src="https://is2-ssl.mzstatic.com/image/thumb/Purple126/v4/a8/fd/5a/a8fd5a84-c6f1-355f-3b9f-6e86598efaa3/XCEL.png/1200x630bb.png" style="padding-right:10px;" />
-<img align="left" alt="PLC Program" width="30px" src="https://thumbs.dreamstime.com/b/plc-icon-plc-controller-258675542.jpg" style="padding-right:0px;" />
+I am a **Manufacturing & Test Automation Engineer** at **Continental Automotive Hungary Kft.** (Budapest) and a **Full-Stack Developer** specializing in **Industry 4.0 digitalization**. I build production-ready web platforms, data pipelines, and AI-assisted tools that replace manual shop-floor workflows across quality engineering, production planning, lean logistics, and continuous improvement.
 
-<br />
-<br />
+- **Current Role:** Test Automation & Manufacturing Digitalization at **Continental Automotive Hungary Kft.** (Budapest, Hungary)
+- **Engineering & Quality:** Certified **Lean Six Sigma Green Belt** | MES Integration, Digital Twin, AOI Inspection, APQP, CP-PFMEA, Robotics & PLC
+- **Software & AI:** Enterprise **ASP.NET Core (.NET 8/9)**, **C#**, **SQL Server / Oracle**, **Python (Django, ML, RAG/LLM)**, **Power BI**
+- **Education & Research:** M.Eng. in Industrial Engineering (**BINUS University**, published in *IJTech*) & B.Eng. in Electrical Engineering (**State Polytechnic of Malang**) | Speaker at **AI Convention 2024** (*AI for Decision Makers*)
 
 ---
-### Connect with me:
 
-[![website](./img/linkedin-light.svg)](https://www.linkedin.com/in/bhaktipradana/#gh-light-mode-only)
-[![website](./img/linkedin-dark.svg)](https://www.linkedin.com/in/bhaktipradana/#gh-dark-mode-only)
-&nbsp;&nbsp;
-[![website](./img/instagram-light.svg)](https://www.instagram.com/bhakti_pradana/#gh-light-mode-only)
-[![website](./img/instagram-dark.svg)](https://www.instagram.com/bhakti_pradana/#gh-dark-mode-only)
+## Featured Manufacturing & Full-Stack Systems
+
+| Project | Domain | Description | Tech Stack |
+| :--- | :--- | :--- | :--- |
+| **[APQP Digitalization](https://github.com/BhaktiPradana/APQPDigitalization)** | Quality Engineering | End-to-end APQP phase management (VOC, assumptions, multi-stage approvals, PDF reporting & SLA reminders) | `ASP.NET Core MVC` `C#` `SQL Server` |
+| **[CP-PFMEA Digitalization](https://github.com/BhaktiPradana/CPFMEADigitalization)** | Quality & Risk | Digital Control Plan & Process FMEA platform with automated risk/RPN calculation and audit tracking | `ASP.NET Core MVC` `C#` `Bootstrap` |
+| **[Buy-Off Digitalization](https://github.com/BhaktiPradana/BuyOffDigitalization)** | Tooling & SMT | Enterprise SMT Stencil & Production Fixture qualification workflow with multi-stage approvals, FTP media & PDF reports | `.NET 9` `Dapper` `SQL Server` |
+| **[Production Planning System](https://github.com/BhaktiPradana/ProductionPlanningSystem)** | Production Control | Production scheduling, ICT/FCT line tracking, kitting shortage monitoring, and item master control | `ASP.NET Core MVC` `C#` `FTP` |
+| **[Supermarket Production Line](https://github.com/BhaktiPradana/SupermarketProductionLine)** | Lean Logistics | QR-enabled supermarket inventory, MPN-to-rack mapping, project allocation, and line-side transactions | `ASP.NET Core MVC` `EF Core` `T-SQL` |
+| **[CI Hub Dashboard](https://github.com/BhaktiPradana/CIHub)** & **[CI LSS](https://github.com/BhaktiPradana/CILss)** | Continuous Improvement | Centralized cost-saving dashboard and Lean Six Sigma belt training tracker (White to Black Belt) | `.NET 9` `Razor Pages` `SQL Server` |
+| **[Employee Management System](https://github.com/BhaktiPradana/EmployeeManagementSystem)** | Enterprise HR Ops | Full-stack workforce management platform with RBAC, multi-tier approvals, and automated PDF/Excel reports | `.NET 8` `EF Core 9` `Bootstrap 5` |
+| **[RAG for Semiconductor Productivity](https://github.com/BhaktiPradana/RAG-for-Semiconductor-Productivity-Rule-Identification-)** | Applied AI / RAG | LLM + RAG Continuous Improvement saving recommender & productivity rule identification with Ollama & LoRA | `Python` `Ollama` `LoRA` `SQL Server` |
+
+---
+
+## Core Capabilities & Tech Stack
+
+### Full-Stack Software & Data Engineering
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET%208%20%2F%209-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle%20DB-F80000?style=flat-square&logo=oracle&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap%205-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Ollama / RAG](https://img.shields.io/badge/LLM%20%2F%20RAG-111827?style=flat-square&logo=openai&logoColor=white)
+
+### Manufacturing, Quality & Industrial Automation
+`Industry 4.0 Digitalization` · `Test Automation` · `MES Integration` · `Digital Twin` · `AOI Vision Inspection` · `Robotics & PLC` · `APQP` · `Control Plan & PFMEA` · `Tooling & Fixture Buy-Off` · `Lean Six Sigma (Green Belt)` · `Value Stream Mapping (VSM)` · `Production Planning & Kanban` · `SPC / Cpk`
+
+---
+
+## Career & Education Highlights
+
+### Experience
+- **Test Automation Engineer** — [Continental Automotive Hungary Kft.](https://www.continental.com/hu-hu/) · *Budapest, Hungary (Apr 2023 – Present)*
+  - Industrial automation, Digital Twin validation, MES control integration, AOI camera inspection, robotics configuration, Oracle/C++/Python test scripting, and Power BI analytics.
+  - Shared insights at **AI Convention 2024** (*AI for Decision Makers*).
+- **Maintenance Supervisor (Coil Automotive)** — [Panasonic Industrial Devices](https://panasonic.jp/) · *Batam, Indonesia (Apr 2022 – 2023)*
+  - Led maintenance operations, preventive maintenance strategy, machine capability (Cpk) verification, auto electrical inspection correlation, and line efficiency stabilization.
+- **Process Improvement Engineer** — [Dynacast International](https://www.dynacast.com/en) · *Batam, Indonesia (Apr 2021 – 2022)*
+  - Drove tooling cost reduction, cycle-time optimization, automated weight-sorting systems, fine-trimming cutter lifetime modeling, and manual-to-ultrasonic degating conversion.
+
+### Education
+- **M.Eng. in Industrial Engineering** — [BINUS University](https://binus.ac.id/) · *2023 – 2025* · Published in *IJTech*: [doi.org/10.14716/ijtech.v16i6.7557](https://doi.org/10.14716/ijtech.v16i6.7557)
+- **B.Eng. in Electrical Engineering** — [State Polytechnic of Malang](https://polinema.ac.id/) · *2016 – 2020* · Software Robotics Community & Chairman of Student Representative Council
+- **Automation Industry Engineering** — SMK Mambaul Ulum · *2013 – 2016*
+
+---
+
+<div align="center">
+
+### Let's Connect
+
+Open to collaborations in **Manufacturing Digitalization**, **Industry 4.0 Full-Stack Engineering**, **Test Automation**, and **Applied AI for Operations**.
+
+[![Portfolio](https://img.shields.io/badge/View%20Full%20Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://project-portofolio-beta.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhaktipradana/)
+
+</div>
