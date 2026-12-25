@@ -6,7 +6,7 @@
 
 *Bridging shop-floor manufacturing excellence with enterprise full-stack software, Industry 4.0 digitalization, and applied AI.*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://project-portofolio-beta.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portofolio-bhakti.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Bhakti%20Pradana-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhaktipradana/)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhaktipradana24@gmail.com)
 [![Publication](https://img.shields.io/badge/IJTech-Publication-1F6FEB?style=for-the-badge&logo=googlescholar&logoColor=white)](https://doi.org/10.14716/ijtech.v16i6.7557)
@@ -77,8 +77,8 @@ I am a **Manufacturing & Test Automation Engineer** at **Continental Automotive 
   - Drove tooling cost reduction, cycle-time optimization, automated weight-sorting systems, fine-trimming cutter lifetime modeling, and manual-to-ultrasonic degating conversion.
 
 ### Education
-- **M.Eng. in Industrial Engineering** — [BINUS University](https://binus.ac.id/) · *2023 – 2025* · Published in *IJTech*: [doi.org/10.14716/ijtech.v16i6.7557](https://doi.org/10.14716/ijtech.v16i6.7557)
-- **B.Eng. in Electrical Engineering** — [State Polytechnic of Malang](https://polinema.ac.id/) · *2016 – 2020* · Software Robotics Community & Chairman of Student Representative Council
+- **M.Sc. in Industrial Engineering** — [BINUS University](https://binus.ac.id/) · *2023 – 2025* · Published in *IJTech*: [doi.org/10.14716/ijtech.v16i6.7557](https://doi.org/10.14716/ijtech.v16i6.7557)
+- **B.App.Eng. in Electrical Engineering** — [State Polytechnic of Malang](https://polinema.ac.id/) · *2016 – 2020* · Software Robotics Community & Chairman of Student Representative Council
 - **Automation Industry Engineering** — SMK Mambaul Ulum · *2013 – 2016*
 
 ---
@@ -89,7 +89,7 @@ I am a **Manufacturing & Test Automation Engineer** at **Continental Automotive 
 
 Open to collaborations in **Manufacturing Digitalization**, **Industry 4.0 Full-Stack Engineering**, **Test Automation**, and **Applied AI for Operations**.
 
-[![Portfolio](https://img.shields.io/badge/View%20Full%20Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://project-portofolio-beta.vercel.app)
+[![Portfolio](https://img.shields.io/badge/View%20Full%20Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portofolio-bhakti.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhaktipradana/)
 
 </div>
